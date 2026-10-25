@@ -179,6 +179,10 @@ fun AplicacionMasterMartini() {
                         }
                     )
 
+                    "ubicacion" -> UbicacionScreen(
+                        onVolver = { pantallaActual = "inicio" }
+                    )
+
                     // PERFIL
                     "perfil" -> PerfilScreen(
                         onVolver = {

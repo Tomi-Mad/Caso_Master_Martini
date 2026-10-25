@@ -1,4 +1,3 @@
-
 package com.example.mastermartini.screens
 
 import androidx.compose.foundation.layout.*
@@ -64,6 +63,10 @@ fun InicioScreen(onNavegar: (String) -> Unit) {
             onNavegar("camara")
         }
 
+        // Segundo recurso nativo: ubicación del dispositivo
+        BotonInicio("Mi ubicación 📍") {
+            onNavegar("ubicacion")
+        }
     }
 }
 
