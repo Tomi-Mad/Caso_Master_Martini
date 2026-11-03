@@ -1,4 +1,3 @@
-
 package com.example.mastermartini.data
 
 data class Video(
@@ -13,37 +12,38 @@ data class Video(
 val videosEjemplo = listOf(
     Video(
         id = 1,
-        titulo = "Introducción a las masas laminadas",
-        categoria = "Panadería y Pastelería",
-        descripcion = "Contenido educativo sobre los fundamentos del laminado y la preparación de masas de hojaldre.",
-        duracion = "Por definir",
-        urlVideo = ""
+        titulo = "Video técnico 1 - Master Martini",
+        categoria = "Contenido gastronómico",
+        descripcion = "Video seleccionado del canal de Master Martini Chile. Consulta el contenido completo en YouTube.",
+        duracion = "Por confirmar",
+        urlVideo = "https://youtu.be/-8KFtkMyntY"
     ),
 
     Video(
         id = 2,
-        titulo = "Técnicas básicas de chocolatería",
-        categoria = "Chocolatería",
-        descripcion = "Introducción a las técnicas de trabajo con chocolate para preparaciones de pastelería.",
-        duracion = "Por definir",
-        urlVideo = ""
+        titulo = "Video técnico 2 - Master Martini",
+        categoria = "Contenido gastronómico",
+        descripcion = "Video seleccionado del canal de Master Martini Chile. Consulta el contenido completo en YouTube.",
+        duracion = "Por confirmar",
+        urlVideo = "https://youtu.be/vmC2JpTvrLM"
     ),
 
     Video(
         id = 3,
-        titulo = "Fundamentos de la heladería artesanal",
-        categoria = "Gelatería",
-        descripcion = "Contenido introductorio sobre ingredientes, mezclas y procesos utilizados en heladería.",
-        duracion = "Por definir",
-        urlVideo = ""
+        titulo = "Video técnico 3 - Master Martini",
+        categoria = "Contenido gastronómico",
+        descripcion = "Video seleccionado del canal de Master Martini Chile. Consulta el contenido completo en YouTube.",
+        duracion = "Por confirmar",
+        urlVideo = "https://youtu.be/3n-h0n7Ttks"
     ),
 
     Video(
         id = 4,
-        titulo = "Decoración de tortas y pasteles",
-        categoria = "Pastelería",
-        descripcion = "Introducción a técnicas de decoración y presentación de productos de pastelería.",
-        duracion = "Por definir",
-        urlVideo = ""
+        titulo = "Video técnico 4 - Master Martini",
+        categoria = "Contenido gastronómico",
+        descripcion = "Video seleccionado del canal de Master Martini Chile. Consulta el contenido completo en YouTube.",
+        duracion = "Por confirmar",
+        urlVideo = "https://youtu.be/R2N_oOG0xI8"
     )
 )
+
