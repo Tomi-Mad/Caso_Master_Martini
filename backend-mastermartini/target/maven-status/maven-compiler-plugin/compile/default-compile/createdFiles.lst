@@ -1,0 +1,6 @@
+cl\mastermartini\backend\model\RecetaDto.class
+cl\mastermartini\backend\MasterMartiniBackendApplication.class
+cl\mastermartini\backend\model\ProductoDto.class
+cl\mastermartini\backend\controller\RecetaController.class
+cl\mastermartini\backend\controller\HealthController.class
+cl\mastermartini\backend\controller\ProductoController.class
